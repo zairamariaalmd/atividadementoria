@@ -1,0 +1,40 @@
+<html>
+<head>
+<title>Atividade2Monitoria</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #bcbec4;}
+</style>
+</head>
+<body bgcolor="#1e1f22">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+Atividade2Monitoria</font>
+</center></td></tr></table>
+<pre><span class="s0">import java.util.Scanner;</span>
+
+<span class="s0">public class Atividade2Monitoria {</span>
+    <span class="s0">public static void main(String[] args) {</span>
+    <span class="s0">Scanner scanner = new</span>
+ <span class="s0">Scanner(System.in);</span>
+
+    <span class="s0">//Entrada da temperatura em Celsius</span>
+        <span class="s0">System.out.print(&quot;Digite a temperatura em graus Celsius:&quot;);</span>
+        <span class="s0">double celsius = scanner.nextDouble();</span>
+
+        <span class="s0">// Conversão para Fahrenheit</span>
+        <span class="s0">double fahrenheit = (celsius * 9 / 5 )  + 32;</span>
+        
+        <span class="s0">//Conversão para Kelvin</span>
+        <span class="s0">double Kelvin = celsius + 273.15;</span>
+        
+        <span class="s0">//Imprimir resultados</span>
+        <span class="s0">System.out.println(&quot;\nResultados:&quot;);</span>
+        <span class="s0">System.out.printf(&quot;%.2fºC é igual a %.2fºF\n&quot;,celsius,fahrenheit);</span>
+        <span class="s0">System.out.printf(&quot;%.2fºC é igual a %.2fK\n&quot;,celsius,Kelvin);</span>
+
+    <span class="s0">}</span>
+<span class="s0">}</span></pre>
+</body>
+</html>
